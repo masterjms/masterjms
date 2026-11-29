@@ -3,19 +3,19 @@
 <rect x="0.5" y="0.5" width="494" height="168" rx="4.5" fill="#fffefe" stroke="#e4e2e2"/>
 <text x="25" y="35" class="h">Most Used Languages</text>
 <rect x="25" y="55" width="445" height="8" rx="4" fill="#e4e2e2"/>
-<rect x="25.0" y="55" width="244.9" height="8" fill="#3572A5"/>
-<rect x="269.9" y="55" width="109.9" height="8" fill="#3178c6"/>
-<rect x="379.8" y="55" width="22.3" height="8" fill="#7355dd"/>
-<rect x="402.1" y="55" width="13.8" height="8" fill="#89e051"/>
-<rect x="415.9" y="55" width="13.0" height="8" fill="#f1e05a"/>
-<rect x="428.9" y="55" width="10.8" height="8" fill="#A97BFF"/>
+<rect x="25.0" y="55" width="245.7" height="8" fill="#3572A5"/>
+<rect x="270.7" y="55" width="109.4" height="8" fill="#3178c6"/>
+<rect x="380.0" y="55" width="22.2" height="8" fill="#7355dd"/>
+<rect x="402.3" y="55" width="13.9" height="8" fill="#89e051"/>
+<rect x="416.2" y="55" width="12.9" height="8" fill="#f1e05a"/>
+<rect x="429.1" y="55" width="10.8" height="8" fill="#A97BFF"/>
 <rect x="25" y="55" width="445" height="8" rx="4" fill="none" stroke="#fffefe" stroke-width="2"/>
 <circle cx="30.0" cy="85" r="5" fill="#3572A5"/>
 <text x="41.0" y="89" class="l">Python</text>
-<text x="87" y="89" class="p">55.0%</text>
+<text x="87" y="89" class="p">55.2%</text>
 <circle cx="252.5" cy="85" r="5" fill="#3178c6"/>
 <text x="263.5" y="89" class="l">TypeScript</text>
-<text x="336" y="89" class="p">24.7%</text>
+<text x="336" y="89" class="p">24.6%</text>
 <circle cx="30.0" cy="107" r="5" fill="#7355dd"/>
 <text x="41.0" y="111" class="l">C#</text>
 <text x="60" y="111" class="p">5.0%</text>
